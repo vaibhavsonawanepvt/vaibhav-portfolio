@@ -47,74 +47,87 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (mobileMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+    return () => {
+      document.body.style.overflow = 'unset';
+    };
+  }, [mobileMenuOpen]);
+
   const closeMobileMenu = () => {
     setMobileMenuOpen(false);
   };
 
   return (
-    <header className={`navbar-header ${isScrolled ? 'scrolled' : ''}`}>
-      <div className="container navbar-container">
-        {/* Brand Logo */}
-        <a href="#home" className="navbar-logo" onClick={closeMobileMenu}>
-          <div className="logo-avatar-box">
-            <img 
-              src={personalData.dpImage} 
-              alt={personalData.name} 
-              className="logo-avatar-img"
-            />
+    <>
+      <header className={`navbar-header ${isScrolled ? 'scrolled' : ''}`}>
+        <div className="container navbar-container">
+          {/* Brand Logo */}
+          <a href="#home" className="navbar-logo" onClick={closeMobileMenu}>
+            <div className="logo-avatar-box">
+              <img 
+                src={personalData.dpImage} 
+                alt={personalData.name} 
+                className="logo-avatar-img"
+              />
+            </div>
+            <span className="logo-text">
+              Vaibhav <span className="logo-surname">Sonawane</span>
+            </span>
+          </a>
+
+          {/* Desktop Nav Links */}
+          <nav className="navbar-nav desktop-nav">
+            <ul className="nav-list">
+              {navItems.map((item) => (
+                <li key={item.name} className="nav-item">
+                  <a
+                    href={item.href}
+                    className={`nav-link ${activeSection === item.href.slice(1) ? 'active' : ''}`}
+                  >
+                    {item.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          {/* Actions (Resume + Hire Me + Mobile Hamburger) */}
+          <div className="navbar-actions">
+            <a
+              href={personalData.resumeLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-resume desktop-only"
+              title="Open Resume"
+            >
+              <FileText size={16} />
+              <span>Resume</span>
+            </a>
+
+            <a href="#contact" className="btn-hire-me desktop-only">
+              <span>Hire Me</span>
+              <ArrowRight size={15} />
+            </a>
+
+            {/* Mobile Menu Toggle Button */}
+            <button
+              type="button"
+              className="mobile-toggle-btn"
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle navigation menu"
+            >
+              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
           </div>
-          <span className="logo-text">
-            Vaibhav <span className="logo-surname">Sonawane</span>
-          </span>
-        </a>
-
-        {/* Desktop Nav Links */}
-        <nav className="navbar-nav desktop-nav">
-          <ul className="nav-list">
-            {navItems.map((item) => (
-              <li key={item.name} className="nav-item">
-                <a
-                  href={item.href}
-                  className={`nav-link ${activeSection === item.href.slice(1) ? 'active' : ''}`}
-                >
-                  {item.name}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        {/* Actions (Resume + Hire Me + Mobile Hamburger) */}
-        <div className="navbar-actions">
-          <a
-            href={personalData.resumeLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-resume desktop-only"
-            title="Open Resume"
-          >
-            <FileText size={16} />
-            <span>Resume</span>
-          </a>
-
-          <a href="#contact" className="btn-hire-me desktop-only">
-            <span>Hire Me</span>
-            <ArrowRight size={15} />
-          </a>
-
-          {/* Mobile Menu Toggle Button */}
-          <button
-            type="button"
-            className="mobile-toggle-btn"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle navigation menu"
-          >
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
         </div>
-      </div>
+      </header>
 
-      {/* Mobile Drawer Navigation */}
+      {/* Mobile Drawer Navigation (outside header so it has true 100vw x 100vh viewport) */}
       <div className={`mobile-drawer ${mobileMenuOpen ? 'open' : ''}`}>
         <div className="mobile-drawer-overlay" onClick={closeMobileMenu}></div>
         <div className="mobile-drawer-content">
@@ -178,7 +191,7 @@ const Navbar = () => {
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 };
 
