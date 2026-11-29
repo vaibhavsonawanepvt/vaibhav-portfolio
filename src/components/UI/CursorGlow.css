@@ -1,0 +1,40 @@
+/* Ambient subtle spotlight illumination behind text/cards */
+.cursor-ambient-spotlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 500px;
+  height: 500px;
+  margin-top: -250px;
+  margin-left: -250px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.08) 0%,
+    rgba(99, 102, 241, 0.04) 40%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  will-change: transform;
+}
+
+.cursor-ambient-spotlight.visible {
+  opacity: 1;
+}
+
+/* Ensure main content and footer sit cleanly above ambient light */
+.main-content,
+.footer-section {
+  position: relative;
+  z-index: 1;
+}
+
+/* Disable on touch devices */
+@media (hover: none) or (pointer: coarse) {
+  .cursor-ambient-spotlight {
+    display: none !important;
+  }
+}
