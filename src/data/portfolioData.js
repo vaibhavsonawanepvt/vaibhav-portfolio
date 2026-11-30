@@ -57,8 +57,8 @@ I specialize in building high-speed web and mobile applications using React.js, 
 };
 
 export const socialLinks = {
-  github: "https://github.com/vaibhav8845",
-  githubRepos: "https://github.com/vaibhav8845?tab=repositories",
+  github: "https://github.com/vaibhavsonawanepvt",
+  githubRepos: "https://github.com/vaibhavsonawanepvt?tab=repositories",
   linkedin: "https://www.linkedin.com/in/vaibhav-sonawane-937324247/",
   email: "mailto:vaibhavsonawane.pvt@gmail.com",
   phone: "tel:+918862088631"
@@ -137,46 +137,68 @@ export const educationData = {
 export const projectsData = [
   {
     id: 1,
-    title: "Password Generator Pro",
-    category: "React App",
-    description: "A secure and customizable web application to generate bulletproof passwords with configurable length, character sets (uppercase, lowercase, numbers, special symbols), real-time strength evaluation, and one-tap clipboard copy.",
-    tech: ["React.js", "JavaScript", "CSS Modules", "Clipboard API", "Vercel Hosting"],
+    title: "Krushi Sathi AI Web Platform",
+    category: "Full Stack",
+    description: "Multilingual AI-driven agricultural platform empowering farmers with disease diagnostics, crop health analytics, real-time market rates, and interactive advisory built with React, Framer Motion, and i18next.",
+    tech: ["React.js", "Framer Motion", "i18next", "REST APIs", "Vercel"],
     image: projectCoverImg,
-    demoLink: "https://vaibhav8845.github.io/Vaibhav-Portfolio/",
-    githubLink: "https://github.com/vaibhav8845",
+    demoLink: "https://github.com/vaibhavsonawanepvt/Krushi-Sathi-AI-Website.",
+    githubLink: "https://github.com/vaibhavsonawanepvt/Krushi-Sathi-AI-Website.",
     featured: true
   },
   {
     id: 2,
-    title: "Instant QR Code Generator",
-    category: "Utility Tool",
-    description: "A fast, interactive QR Code generator that converts any text, link, contact, or Wi-Fi credential into high-resolution scannable QR codes instantly via dynamic API integration with instant SVG/PNG download.",
-    tech: ["React.js", "REST API", "Dynamic Fetch", "Canvas", "Cloud Hosting"],
+    title: "ShareDrop Web (P2P & PostgreSQL)",
+    category: "Full Stack",
+    description: "Real-time cross-device file sharing and P2P data transfer web platform featuring QR code device pairing with html5-qrcode, PostgreSQL metadata storage, Express REST endpoints, and Multer multipart streaming.",
+    tech: ["React.js", "Node.js & Express", "PostgreSQL", "QR Code API", "Tailwind CSS"],
     image: projectCoverImg,
-    demoLink: "https://vaibhav8845.github.io/Vaibhav-Portfolio/",
-    githubLink: "https://github.com/vaibhav8845",
+    demoLink: "https://github.com/vaibhavsonawanepvt/sharedropweb",
+    githubLink: "https://github.com/vaibhavsonawanepvt/sharedropweb",
     featured: true
   },
   {
     id: 3,
-    title: "Multi-Theme Smart Calculator",
-    category: "React App",
-    description: "A feature-packed responsive calculator capable of executing standard arithmetic operations, decimal math, percentage calculations, memory operations, and seamless switching between 3 distinct aesthetic UI themes.",
-    tech: ["React.js", "State Management", "Theme System", "CSS3", "GitHub Pages"],
+    title: "Krushi Sathi Admin Dashboard",
+    category: "Admin & Tools",
+    description: "Comprehensive administrative management console for agricultural data records, user role metrics, dynamic crop query analytics, and API health monitoring built with React, Axios, and modular dashboard widgets.",
+    tech: ["React.js", "Axios", "REST API", "Admin Dashboard", "Cloud Hosting"],
     image: projectCoverImg,
-    demoLink: "https://vaibhav8845.github.io/Vaibhav-Portfolio/",
-    githubLink: "https://github.com/vaibhav8845",
+    demoLink: "https://github.com/vaibhavsonawanepvt/krushisathiaiadminpanel",
+    githubLink: "https://github.com/vaibhavsonawanepvt/krushisathiaiadminpanel",
     featured: true
   },
   {
     id: 4,
-    title: "Full-Stack Developer Showcase",
-    category: "Portfolio",
-    description: "High-performance developer showcase built with modular React architecture, PostgreSQL/database demonstrations, Flutter capabilities, and live Web3Forms messaging.",
-    tech: ["React 19", "Vite", "Modular CSS", "PostgreSQL", "Cloud Hosting"],
+    title: "Aarambh Tours & Travels",
+    category: "React App",
+    description: "Modern commercial booking and vehicle rental platform featuring interactive fleet catalogs, responsive travel package showcases, destination guides, and direct customer booking enquiry forms.",
+    tech: ["React.js", "JavaScript (ES6+)", "Modern CSS3", "Booking Engine", "GitHub Pages"],
     image: projectCoverImg,
-    demoLink: "#",
-    githubLink: "https://github.com/vaibhav8845",
+    demoLink: "https://github.com/vaibhavsonawanepvt/Aarambh-Tours-Travels",
+    githubLink: "https://github.com/vaibhavsonawanepvt/Aarambh-Tours-Travels",
+    featured: true
+  },
+  {
+    id: 5,
+    title: "Yogesh Tech Agency Showcase",
+    category: "React App",
+    description: "High-impact tech agency web showcase highlighting digital transformation services, interactive solutions portfolio, modern service matrices, and client conversion workflows using React and Tailwind.",
+    tech: ["React.js", "Tailwind CSS", "React Router", "Responsive UI", "Vercel"],
+    image: projectCoverImg,
+    demoLink: "https://github.com/vaibhavsonawanepvt/Yogesh-Tech-",
+    githubLink: "https://github.com/vaibhavsonawanepvt/Yogesh-Tech-",
+    featured: true
+  },
+  {
+    id: 6,
+    title: "Vaibhav Developer Portfolio",
+    category: "Portfolio",
+    description: "Ultra-premium developer portfolio showcase built with React 19, Vite, modular CSS, interactive animations, resume delivery system, and live Web3Forms contact integration hosted on Vercel.",
+    tech: ["React 19", "Vite", "Modular CSS", "PostgreSQL", "Web3Forms"],
+    image: projectCoverImg,
+    demoLink: "https://vaibhav-portfolio-tau-rouge.vercel.app",
+    githubLink: "https://github.com/vaibhavsonawanepvt/vaibhav-portfolio",
     featured: true
   }
 ];
