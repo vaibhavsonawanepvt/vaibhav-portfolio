@@ -4,8 +4,8 @@ import universityImg from '../assets/images/1571638451phpyN6IpT.jpg';
 import eduBadgeImg from '../assets/images/kindpng_2158189.png';
 import projectCoverImg from '../assets/images/project-cover10.png';
 import resumePdf from '../assets/Vaibhav-Sonawane-Resume.pdf';
-import hackathonCertImg from '../assets/certificates/Vaibhav-Sonawane-upGrad-AiVerse-Hackathon.jpg';
-import simplilearnCertImg from '../assets/certificates/Vaibhav-Sonawane-Simplilearn-ReactJS.png';
+import hackathonCertPdf from '../assets/certificates/Vaibhav-Sonawane-upGrad-AiVerse-Hackathon.pdf';
+import simplilearnCertPdf from '../assets/certificates/Vaibhav-Sonawane-Simplilearn-ReactJS.pdf';
 import accentureCertPdf from '../assets/certificates/Vaibhav-Sonawane-Accenture-Data-Analytics.pdf';
 
 export const personalData = {
@@ -243,8 +243,10 @@ export const certificationsData = [
     platform: "upgrad",
     platformIcon: "🏆",
     verified: true,
-    file: hackathonCertImg,
-    isPdf: false,
+    file: hackathonCertPdf,
+    isPdf: true,
+    formatTag: "Official PDF Document",
+    colorAccent: "crimson",
     credentialNote: "Awarded as part of the winning team at AiVerse Hackathon, Pune in recognition of outstanding performance and contribution by Mayank Kumar (Director | upGrad).",
     featured: true
   },
@@ -258,8 +260,10 @@ export const certificationsData = [
     platform: "simplilearn",
     platformIcon: "⚛️",
     verified: true,
-    file: simplilearnCertImg,
-    isPdf: false,
+    file: simplilearnCertPdf,
+    isPdf: true,
+    formatTag: "Official PDF Document",
+    colorAccent: "cyan",
     credentialNote: "Verified certificate of completion issued by Krishna Kumar (CEO, Simplilearn) validating fundamental and component-driven React skills.",
     featured: true
   },
@@ -275,6 +279,8 @@ export const certificationsData = [
     verified: true,
     file: accentureCertPdf,
     isPdf: true,
+    formatTag: "Official PDF Document",
+    colorAccent: "purple",
     verificationCode: "sjkA4AH42Q9d5CvTF | User: t9QTrG6E6bcus2DQs",
     credentialNote: "Completed practical job simulation in data understanding, cleaning, modeling, and client presentation issued by Caroline Dudley (MD, Accenture) & Tom Brunskill (CEO, Forage).",
     featured: true
@@ -291,6 +297,8 @@ export const certificationsData = [
     verified: true,
     file: null,
     isPdf: false,
+    formatTag: "Curriculum Credential",
+    colorAccent: "emerald",
     credentialNote: "Comprehensive backend architecture training validating REST API development, middleware pipelines, and relational database systems.",
     featured: false
   }

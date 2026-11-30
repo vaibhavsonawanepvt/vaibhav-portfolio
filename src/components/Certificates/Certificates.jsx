@@ -88,29 +88,18 @@ const Certificates = () => {
                 onClick={() => cert.file && handlePreview(cert)}
                 role={cert.file ? "button" : undefined}
                 tabIndex={cert.file ? 0 : undefined}
-                title={cert.file ? "Click to preview certificate" : undefined}
+                title={cert.file ? "Click to preview official PDF" : undefined}
               >
                 {cert.file ? (
-                  cert.isPdf ? (
-                    <div className="cert-pdf-preview">
-                      <div className="pdf-icon-mini">
-                        <FileText size={22} className="pdf-icon" />
-                      </div>
-                      <div className="pdf-meta-mini">
-                        <span className="pdf-name">Accenture Simulation</span>
-                        <span className="pdf-tag">Official PDF</span>
-                      </div>
+                  <div className={`cert-pdf-preview accent-${cert.colorAccent || 'purple'}`}>
+                    <div className="pdf-icon-mini">
+                      <FileText size={22} className="pdf-icon" />
                     </div>
-                  ) : (
-                    <div className="cert-img-wrapper">
-                      <img 
-                        src={cert.file} 
-                        alt={cert.title} 
-                        className="cert-thumbnail-img" 
-                        loading="lazy" 
-                      />
+                    <div className="pdf-meta-mini">
+                      <span className="pdf-name">{cert.issuer}</span>
+                      <span className="pdf-tag">{cert.formatTag || 'Official PDF Document'}</span>
                     </div>
-                  )
+                  </div>
                 ) : (
                   <div className="cert-placeholder-banner">
                     <Award size={26} className="placeholder-icon" />
@@ -122,7 +111,7 @@ const Certificates = () => {
                   <div className="cert-media-overlay">
                     <span className="overlay-btn-preview">
                       <Eye size={13} />
-                      <span>Quick View</span>
+                      <span>Quick View PDF</span>
                     </span>
                   </div>
                 )}
