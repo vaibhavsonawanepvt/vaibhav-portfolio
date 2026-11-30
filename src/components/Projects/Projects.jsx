@@ -68,9 +68,9 @@ const Projects = () => {
                   <span className="dot dot-yellow"></span>
                   <span className="dot dot-green"></span>
                 </div>
-                <div className="window-url-bar">
+                <div className="window-url-bar" title={project.demoLink}>
                   <Globe size={11} className="url-icon" />
-                  <span>vaibhav.dev/app/{project.id}</span>
+                  <span>{project.demoLink.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
                 </div>
                 <span className="window-category-tag">
                   {project.category}

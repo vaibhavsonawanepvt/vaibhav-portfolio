@@ -142,7 +142,7 @@ export const projectsData = [
     description: "Multilingual AI-driven agricultural platform empowering farmers with disease diagnostics, crop health analytics, real-time market rates, and interactive advisory built with React, Framer Motion, and i18next.",
     tech: ["React.js", "Framer Motion", "i18next", "REST APIs", "Vercel"],
     image: projectCoverImg,
-    demoLink: "https://github.com/vaibhavsonawanepvt/Krushi-Sathi-AI-Website.",
+    demoLink: "https://www.krushisathiai.in/",
     githubLink: "https://github.com/vaibhavsonawanepvt/Krushi-Sathi-AI-Website.",
     featured: true
   },
@@ -153,7 +153,7 @@ export const projectsData = [
     description: "Real-time cross-device file sharing and P2P data transfer web platform featuring QR code device pairing with html5-qrcode, PostgreSQL metadata storage, Express REST endpoints, and Multer multipart streaming.",
     tech: ["React.js", "Node.js & Express", "PostgreSQL", "QR Code API", "Tailwind CSS"],
     image: projectCoverImg,
-    demoLink: "https://github.com/vaibhavsonawanepvt/sharedropweb",
+    demoLink: "https://sharedropweb.vercel.app/",
     githubLink: "https://github.com/vaibhavsonawanepvt/sharedropweb",
     featured: true
   },
@@ -164,7 +164,7 @@ export const projectsData = [
     description: "Comprehensive administrative management console for agricultural data records, user role metrics, dynamic crop query analytics, and API health monitoring built with React, Axios, and modular dashboard widgets.",
     tech: ["React.js", "Axios", "REST API", "Admin Dashboard", "Cloud Hosting"],
     image: projectCoverImg,
-    demoLink: "https://github.com/vaibhavsonawanepvt/krushisathiaiadminpanel",
+    demoLink: "https://krushisathiaiadminpanel.vercel.app/login",
     githubLink: "https://github.com/vaibhavsonawanepvt/krushisathiaiadminpanel",
     featured: true
   },
@@ -175,7 +175,7 @@ export const projectsData = [
     description: "Modern commercial booking and vehicle rental platform featuring interactive fleet catalogs, responsive travel package showcases, destination guides, and direct customer booking enquiry forms.",
     tech: ["React.js", "JavaScript (ES6+)", "Modern CSS3", "Booking Engine", "GitHub Pages"],
     image: projectCoverImg,
-    demoLink: "https://github.com/vaibhavsonawanepvt/Aarambh-Tours-Travels",
+    demoLink: "https://aarambhtourstravels.vercel.app/",
     githubLink: "https://github.com/vaibhavsonawanepvt/Aarambh-Tours-Travels",
     featured: true
   },
@@ -186,7 +186,7 @@ export const projectsData = [
     description: "High-impact tech agency web showcase highlighting digital transformation services, interactive solutions portfolio, modern service matrices, and client conversion workflows using React and Tailwind.",
     tech: ["React.js", "Tailwind CSS", "React Router", "Responsive UI", "Vercel"],
     image: projectCoverImg,
-    demoLink: "https://github.com/vaibhavsonawanepvt/Yogesh-Tech-",
+    demoLink: "https://yogesh-tech-beta.vercel.app/",
     githubLink: "https://github.com/vaibhavsonawanepvt/Yogesh-Tech-",
     featured: true
   },
@@ -197,7 +197,7 @@ export const projectsData = [
     description: "Ultra-premium developer portfolio showcase built with React 19, Vite, modular CSS, interactive animations, resume delivery system, and live Web3Forms contact integration hosted on Vercel.",
     tech: ["React 19", "Vite", "Modular CSS", "PostgreSQL", "Web3Forms"],
     image: projectCoverImg,
-    demoLink: "https://vaibhav-portfolio-tau-rouge.vercel.app",
+    demoLink: "https://vaibhav-portfolio-wwf2.vercel.app/#home",
     githubLink: "https://github.com/vaibhavsonawanepvt/vaibhav-portfolio",
     featured: true
   }
