@@ -148,6 +148,17 @@ export const projectsData = [
   },
   {
     id: 2,
+    title: "Krushi Sathi AI Backend & Gemini API",
+    category: "Backend & API",
+    description: "Production Node.js & Express REST microservice powering Krushi Sathi AI. Integrates Google Gemini Generative AI for automated agricultural disease diagnosis, dual database engines (PostgreSQL & MySQL), JWT authentication, Multer media streaming, Docker, and PM2.",
+    tech: ["Node.js & Express", "Google Gemini AI", "PostgreSQL & MySQL", "JWT Auth", "Docker"],
+    image: projectCoverImg,
+    demoLink: "https://www.krushisathiai.in/",
+    githubLink: "https://github.com/vaibhavsonawanepvt/krushisathiaibackend",
+    featured: true
+  },
+  {
+    id: 3,
     title: "ShareDrop Web (P2P & PostgreSQL)",
     category: "Full Stack",
     description: "Real-time cross-device file sharing and P2P data transfer web platform featuring QR code device pairing with html5-qrcode, PostgreSQL metadata storage, Express REST endpoints, and Multer multipart streaming.",
@@ -158,7 +169,18 @@ export const projectsData = [
     featured: true
   },
   {
-    id: 3,
+    id: 4,
+    title: "ShareDrop Cloud Relay & REST API",
+    category: "Backend & API",
+    description: "High-performance backend service and REST relay for ShareDrop P2P transfer network. Engineered with Express, PostgreSQL relational tracking, CORS security, Multer multipart streaming pipelines, and automated connection lifecycle management.",
+    tech: ["Node.js & Express", "PostgreSQL", "REST APIs", "Multer", "CORS Middleware"],
+    image: projectCoverImg,
+    demoLink: "https://sharedropweb.vercel.app/",
+    githubLink: "https://github.com/vaibhavsonawanepvt/sharedropapi",
+    featured: true
+  },
+  {
+    id: 5,
     title: "Krushi Sathi Admin Dashboard",
     category: "Admin & Tools",
     description: "Comprehensive administrative management console for agricultural data records, user role metrics, dynamic crop query analytics, and API health monitoring built with React, Axios, and modular dashboard widgets.",
@@ -169,7 +191,7 @@ export const projectsData = [
     featured: true
   },
   {
-    id: 4,
+    id: 6,
     title: "Aarambh Tours & Travels",
     category: "React App",
     description: "Modern commercial booking and vehicle rental platform featuring interactive fleet catalogs, responsive travel package showcases, destination guides, and direct customer booking enquiry forms.",
@@ -180,7 +202,7 @@ export const projectsData = [
     featured: true
   },
   {
-    id: 5,
+    id: 7,
     title: "Yogesh Tech Agency Showcase",
     category: "React App",
     description: "High-impact tech agency web showcase highlighting digital transformation services, interactive solutions portfolio, modern service matrices, and client conversion workflows using React and Tailwind.",
@@ -191,7 +213,7 @@ export const projectsData = [
     featured: true
   },
   {
-    id: 6,
+    id: 8,
     title: "Vaibhav Developer Portfolio",
     category: "Portfolio",
     description: "Ultra-premium developer portfolio showcase built with React 19, Vite, modular CSS, interactive animations, resume delivery system, and live Web3Forms contact integration hosted on Vercel.",

@@ -16,7 +16,7 @@ import './Projects.css';
 const Projects = () => {
   const [filter, setFilter] = useState('All');
 
-  const categories = ['All', 'Full Stack', 'React App', 'Admin & Tools', 'Portfolio'];
+  const categories = ['All', 'Full Stack', 'Backend & API', 'React App', 'Admin & Tools', 'Portfolio'];
 
   const filteredProjects = filter === 'All'
     ? projectsData
