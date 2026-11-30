@@ -3,6 +3,7 @@ import profilePic from '../assets/images/profile-pic.png';
 import universityImg from '../assets/images/1571638451phpyN6IpT.jpg';
 import eduBadgeImg from '../assets/images/kindpng_2158189.png';
 import projectCoverImg from '../assets/images/project-cover10.png';
+import resumePdf from '../assets/Vaibhav-Sonawane-Resume.pdf';
 
 export const personalData = {
   name: "Vaibhav Sonawane",
@@ -18,7 +19,7 @@ export const personalData = {
   detailedBio: `Hi! I am Vaibhav Sonawane, a passionate Software & Web Developer from Sangamner, Maharashtra. I graduated with a Bachelor of Computer Applications (BCA) from Mysore University (Class of 2026).
 
 I specialize in building high-speed web and mobile applications using React.js, Flutter, and React Native. On the backend, I work comfortably with Node.js, Express, and databases like PostgreSQL, MySQL, and MongoDB. I also have hands-on experience deploying and hosting production web applications on Vercel, Netlify, Render, and GitHub Pages. As a dedicated fresher, I am eager to contribute clean, reliable code to high-impact teams.`,
-  resumeLink: "https://pdf.ac/3LoLPX",
+  resumeLink: resumePdf,
   dpImage: dpImg,
   profileImage: profilePic,
   roles: [
