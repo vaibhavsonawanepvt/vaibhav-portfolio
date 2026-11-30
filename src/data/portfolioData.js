@@ -4,6 +4,9 @@ import universityImg from '../assets/images/1571638451phpyN6IpT.jpg';
 import eduBadgeImg from '../assets/images/kindpng_2158189.png';
 import projectCoverImg from '../assets/images/project-cover10.png';
 import resumePdf from '../assets/Vaibhav-Sonawane-Resume.pdf';
+import hackathonCertImg from '../assets/certificates/Vaibhav-Sonawane-upGrad-AiVerse-Hackathon.jpg';
+import simplilearnCertImg from '../assets/certificates/Vaibhav-Sonawane-Simplilearn-ReactJS.png';
+import accentureCertPdf from '../assets/certificates/Vaibhav-Sonawane-Accenture-Data-Analytics.pdf';
 
 export const personalData = {
   name: "Vaibhav Sonawane",
@@ -37,6 +40,10 @@ I specialize in building high-speed web and mobile applications using React.js, 
     { label: "Availability", value: "Immediate" }
   ],
   fresherHighlights: [
+    {
+      title: "AiVerse Hackathon Winner (upGrad)",
+      desc: "Recognized as part of the winning team at AiVerse Hackathon, Pune by upGrad for building innovative AI-driven software."
+    },
     {
       title: "Full-Stack & Mobile Breadth",
       desc: "Proficient across React.js frontends, Flutter & React Native mobile apps, and Node.js with PostgreSQL/MongoDB backends."
@@ -228,39 +235,64 @@ export const projectsData = [
 export const certificationsData = [
   {
     id: 1,
-    title: "Web Development (HTML, CSS & JS)",
-    issuer: "Udemy & Professional Academy",
-    date: "Certified 2026",
-    skills: ["HTML5", "CSS3", "Responsive Layouts", "Flexbox & Grid"],
-    platform: "udemy",
-    verified: true
+    title: "Winning Team – AiVerse Hackathon, Pune",
+    type: "Certificate of Achievement",
+    issuer: "upGrad",
+    date: "June 2026",
+    skills: ["AI Hackathon", "Generative AI", "Problem Solving", "Team Leadership", "Innovation"],
+    platform: "upgrad",
+    platformIcon: "🏆",
+    verified: true,
+    file: hackathonCertImg,
+    isPdf: false,
+    credentialNote: "Awarded as part of the winning team at AiVerse Hackathon, Pune in recognition of outstanding performance and contribution by Mayank Kumar (Director | upGrad).",
+    featured: true
   },
   {
     id: 2,
-    title: "React.js Complete Masterclass",
-    issuer: "Udemy",
-    date: "Certified 2026",
-    skills: ["Hooks", "Custom Hooks", "State Management", "Redux Toolkit", "Routing"],
-    platform: "udemy",
-    verified: true
+    title: "ReactJS for Beginners",
+    type: "Certificate of Completion",
+    issuer: "Simplilearn SkillUp",
+    date: "February 25, 2025",
+    skills: ["React.js", "Component Architecture", "JSX & Virtual DOM", "State Management", "Hooks"],
+    platform: "simplilearn",
+    platformIcon: "⚛️",
+    verified: true,
+    file: simplilearnCertImg,
+    isPdf: false,
+    credentialNote: "Verified certificate of completion issued by Krishna Kumar (CEO, Simplilearn) validating fundamental and component-driven React skills.",
+    featured: true
   },
   {
     id: 3,
-    title: "Node.js, Express & Database Systems",
-    issuer: "Udemy",
-    date: "Certified 2026",
-    skills: ["Node.js Runtime", "Express", "PostgreSQL", "MongoDB", "REST APIs"],
-    platform: "udemy",
-    verified: true
+    title: "Data Analytics & Visualization Job Simulation",
+    type: "Certificate of Completion",
+    issuer: "Accenture • Forage",
+    date: "March 1st, 2025",
+    skills: ["Data Cleaning & Modeling", "Data Visualization", "Storytelling", "Client Presentation"],
+    platform: "accenture",
+    platformIcon: "📊",
+    verified: true,
+    file: accentureCertPdf,
+    isPdf: true,
+    verificationCode: "sjkA4AH42Q9d5CvTF | User: t9QTrG6E6bcus2DQs",
+    credentialNote: "Completed practical job simulation in data understanding, cleaning, modeling, and client presentation issued by Caroline Dudley (MD, Accenture) & Tom Brunskill (CEO, Forage).",
+    featured: true
   },
   {
     id: 4,
-    title: "Mobile App Development (Flutter & React Native)",
-    issuer: "Professional Course",
+    title: "Node.js, Express & Database Systems",
+    type: "Professional Certification",
+    issuer: "Udemy & Professional Academy",
     date: "Certified 2026",
-    skills: ["Flutter & Dart", "React Native", "Cross-Platform Apps", "Mobile Navigation"],
-    platform: "mobile",
-    verified: true
+    skills: ["Node.js Runtime", "Express", "PostgreSQL", "MongoDB", "REST APIs"],
+    platform: "udemy",
+    platformIcon: "🎓",
+    verified: true,
+    file: null,
+    isPdf: false,
+    credentialNote: "Comprehensive backend architecture training validating REST API development, middleware pipelines, and relational database systems.",
+    featured: false
   }
 ];
 
