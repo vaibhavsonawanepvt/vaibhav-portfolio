@@ -2,11 +2,11 @@ import React, { useState, useEffect } from 'react';
 import { 
   Award, 
   ExternalLink, 
-  BadgeCheck,
-  Eye,
-  FileText,
-  X,
-  Calendar
+  BadgeCheck, 
+  Eye, 
+  FileText, 
+  X, 
+  Calendar 
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { certificationsData, socialLinks } from '../../data/portfolioData';
@@ -36,8 +36,8 @@ const Certificates = () => {
 
   const handleConfetti = () => {
     confetti({
-      particleCount: 45,
-      spread: 60,
+      particleCount: 40,
+      spread: 55,
       origin: { y: 0.7 }
     });
   };
@@ -60,11 +60,11 @@ const Certificates = () => {
             Certifications & <span>Achievements</span>
           </h2>
           <p className="section-subtitle">
-            Industry-recognized certifications, hackathon victories, and structured training validating hands-on engineering capability.
+            Industry credentials, hackathon victories, and verified certifications validating technical depth and hands-on execution.
           </p>
         </div>
 
-        {/* Certificates Grid */}
+        {/* Compact Certificates Grid */}
         <div className="certificates-grid">
           {certificationsData.map((cert) => (
             <div key={cert.id} className="certificate-card">
@@ -76,13 +76,13 @@ const Certificates = () => {
                 </div>
                 {cert.verified && (
                   <div className="cert-verified-badge" title="Verified Certification">
-                    <BadgeCheck size={16} />
+                    <BadgeCheck size={14} />
                     <span>Verified</span>
                   </div>
                 )}
               </div>
 
-              {/* Certificate Media Banner / Thumbnail */}
+              {/* Compact Certificate Media Thumbnail */}
               <div 
                 className={`cert-media-banner ${cert.file ? 'has-media' : 'no-media'}`}
                 onClick={() => cert.file && handlePreview(cert)}
@@ -93,12 +93,12 @@ const Certificates = () => {
                 {cert.file ? (
                   cert.isPdf ? (
                     <div className="cert-pdf-preview">
-                      <div className="pdf-preview-icon-box">
-                        <FileText size={36} className="pdf-icon" />
+                      <div className="pdf-icon-mini">
+                        <FileText size={22} className="pdf-icon" />
                       </div>
-                      <div className="pdf-preview-details">
-                        <span className="pdf-badge">Official PDF Document</span>
-                        <span className="pdf-name">{cert.issuer} Credential</span>
+                      <div className="pdf-meta-mini">
+                        <span className="pdf-name">Accenture Simulation</span>
+                        <span className="pdf-tag">Official PDF</span>
                       </div>
                     </div>
                   ) : (
@@ -113,16 +113,16 @@ const Certificates = () => {
                   )
                 ) : (
                   <div className="cert-placeholder-banner">
-                    <Award size={34} className="placeholder-icon" />
-                    <span>Structured Curriculum</span>
+                    <Award size={26} className="placeholder-icon" />
+                    <span>Curriculum Credential</span>
                   </div>
                 )}
 
                 {cert.file && (
                   <div className="cert-media-overlay">
                     <span className="overlay-btn-preview">
-                      <Eye size={15} />
-                      <span>Quick Preview</span>
+                      <Eye size={13} />
+                      <span>Quick View</span>
                     </span>
                   </div>
                 )}
@@ -130,38 +130,32 @@ const Certificates = () => {
 
               {/* Card Body */}
               <div className="cert-content">
-                <div className="cert-type-tag">
+                <span className="cert-type-tag">
                   {cert.type || 'Certification'}
-                </div>
+                </span>
 
-                <h3 className="cert-title">{cert.title}</h3>
-
-                {cert.credentialNote && (
-                  <p className="cert-note">
-                    {cert.credentialNote}
-                  </p>
-                )}
-
-                {cert.verificationCode && (
-                  <div className="cert-code-row">
-                    <span className="code-label">Verification:</span>
-                    <span className="code-value">{cert.verificationCode}</span>
-                  </div>
-                )}
+                <h3 className="cert-title" title={cert.title}>
+                  {cert.title}
+                </h3>
 
                 <div className="cert-skills-wrap">
-                  {cert.skills.map((skill, idx) => (
+                  {cert.skills.slice(0, 3).map((skill, idx) => (
                     <span key={idx} className="cert-skill-tag">
                       {skill}
                     </span>
                   ))}
+                  {cert.skills.length > 3 && (
+                    <span className="cert-skill-tag more-tag" title={cert.skills.slice(3).join(', ')}>
+                      +{cert.skills.length - 3}
+                    </span>
+                  )}
                 </div>
               </div>
 
               {/* Card Footer */}
               <div className="cert-footer">
                 <span className="cert-status-text">
-                  <Calendar size={13} className="status-icon" />
+                  <Calendar size={12} className="status-icon" />
                   {cert.date}
                 </span>
 
@@ -172,9 +166,9 @@ const Certificates = () => {
                         type="button"
                         className="btn-cert-preview"
                         onClick={() => handlePreview(cert)}
-                        title="Interactive Preview Modal"
+                        title="Quick Preview"
                       >
-                        <Eye size={13} />
+                        <Eye size={12} />
                         <span>Preview</span>
                       </button>
                       <a
@@ -183,10 +177,10 @@ const Certificates = () => {
                         rel="noopener noreferrer"
                         className="btn-cert-download"
                         onClick={handleConfetti}
-                        title="Open Certificate in New Tab"
+                        title="Open Full Certificate"
                       >
-                        <span>View</span>
-                        <ExternalLink size={13} />
+                        <span>Open</span>
+                        <ExternalLink size={12} />
                       </a>
                     </>
                   ) : (
@@ -199,7 +193,7 @@ const Certificates = () => {
                       title="View on LinkedIn"
                     >
                       <span>LinkedIn</span>
-                      <ExternalLink size={13} />
+                      <ExternalLink size={12} />
                     </a>
                   )}
                 </div>
@@ -209,7 +203,7 @@ const Certificates = () => {
         </div>
       </div>
 
-      {/* Interactive Certificate Lightbox Modal */}
+      {/* Interactive Lightbox Modal */}
       {selectedCert && (
         <div className="cert-modal-backdrop" onClick={() => setSelectedCert(null)}>
           <div className="cert-modal-dialog" onClick={(e) => e.stopPropagation()}>
@@ -220,7 +214,7 @@ const Certificates = () => {
                   <span className="platform-icon">{selectedCert.platformIcon || '🎓'}</span>
                   <span>{selectedCert.issuer}</span>
                   <span className="cert-modal-verified-badge">
-                    <BadgeCheck size={14} /> Verified
+                    <BadgeCheck size={13} /> Verified Credential
                   </span>
                 </div>
                 <h3 className="cert-modal-title">{selectedCert.title}</h3>
@@ -231,7 +225,7 @@ const Certificates = () => {
                 onClick={() => setSelectedCert(null)}
                 aria-label="Close modal"
               >
-                <X size={20} />
+                <X size={18} />
               </button>
             </div>
 
@@ -260,11 +254,16 @@ const Certificates = () => {
             <div className="cert-modal-footer">
               <div className="cert-modal-meta">
                 <span className="cert-modal-date">
-                  <Calendar size={14} /> {selectedCert.date}
+                  <Calendar size={13} /> {selectedCert.date}
                 </span>
+                {selectedCert.credentialNote && (
+                  <span className="cert-modal-note">
+                    {selectedCert.credentialNote}
+                  </span>
+                )}
                 {selectedCert.verificationCode && (
                   <span className="cert-modal-code">
-                    ID: {selectedCert.verificationCode}
+                    Verification ID: {selectedCert.verificationCode}
                   </span>
                 )}
               </div>
@@ -276,7 +275,7 @@ const Certificates = () => {
                   className="cert-modal-open-btn"
                   onClick={handleConfetti}
                 >
-                  <span>Open Full Document</span>
+                  <span>Open Original Document</span>
                   <ExternalLink size={14} />
                 </a>
                 <button
