@@ -54,7 +54,7 @@ const About = () => {
               <div className="profile-image-container">
                 <img
                   src={personalData.profileImage}
-                  alt={personalData.name}
+                  alt="Vaibhav Sonawane Portrait - Software & Full-Stack Developer"
                   className="profile-photo"
                 />
               </div>

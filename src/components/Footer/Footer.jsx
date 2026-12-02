@@ -39,18 +39,20 @@ const Footer = () => {
               <a
                 href={socialLinks.github}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="footer-social-btn"
                 title="GitHub"
+                aria-label="Vaibhav Sonawane GitHub"
               >
                 <Github size={18} />
               </a>
               <a
                 href={socialLinks.linkedin}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className="footer-social-btn"
                 title="LinkedIn"
+                aria-label="Vaibhav Sonawane LinkedIn"
               >
                 <Linkedin size={18} />
               </a>

@@ -1,0 +1,17 @@
+{
+  "name": "Vaibhav Sonawane | Full-Stack Developer Portfolio",
+  "short_name": "Vaibhav Sonawane",
+  "description": "Official developer portfolio of Vaibhav Sonawane — Full-Stack, React.js, Flutter & Node.js Engineer (BCA 2026).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1d",
+  "theme_color": "#0a0f1d",
+  "icons": [
+    {
+      "src": "/vaibhav-sonawane-avatar.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

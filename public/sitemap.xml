@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://vaibhav-portfolio-wwf2.vercel.app/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://vaibhav-portfolio-wwf2.vercel.app/vaibhav-sonawane.png</image:loc>
+      <image:title>Vaibhav Sonawane - Full-Stack, React.js &amp; Flutter Developer</image:title>
+      <image:caption>Official developer portfolio portrait of Vaibhav Sonawane, BCA 2026 graduate and Full-Stack Engineer from Sangamner, Maharashtra.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://vaibhav-portfolio-wwf2.vercel.app/vaibhav-sonawane-avatar.png</image:loc>
+      <image:title>Vaibhav Sonawane Profile Avatar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vaibhav-portfolio-wwf2.vercel.app/Vaibhav-Sonawane-Resume.pdf</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

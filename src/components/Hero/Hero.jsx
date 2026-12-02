@@ -121,7 +121,7 @@ const Hero = () => {
             <a
               href={socialLinks.github}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="social-icon-btn"
               aria-label="GitHub Profile"
               title="GitHub Profile"
@@ -131,7 +131,7 @@ const Hero = () => {
             <a
               href={socialLinks.linkedin}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="social-icon-btn"
               aria-label="LinkedIn Profile"
               title="LinkedIn Profile"
@@ -168,7 +168,7 @@ const Hero = () => {
             <div className="avatar-frame">
               <img
                 src={personalData.dpImage}
-                alt={personalData.name}
+                alt="Vaibhav Sonawane - Full-Stack, React.js & Flutter Developer"
                 className="hero-avatar"
               />
             </div>

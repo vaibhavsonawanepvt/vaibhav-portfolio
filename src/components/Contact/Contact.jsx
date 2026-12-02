@@ -225,7 +225,7 @@ const Contact = () => {
                 <a
                   href={socialLinks.github}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="me noopener noreferrer"
                   className="social-pill-btn"
                   title="GitHub Profile"
                 >
@@ -235,7 +235,7 @@ const Contact = () => {
                 <a
                   href={socialLinks.linkedin}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="me noopener noreferrer"
                   className="social-pill-btn"
                   title="LinkedIn Profile"
                 >
